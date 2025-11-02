@@ -1,0 +1,176 @@
+.certificate-panel {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  margin-top: 2rem;
+}
+
+.certificate-panel h2 {
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.certificate-eligible,
+.certificate-ineligible {
+  text-align: center;
+}
+
+.success-badge {
+  background: linear-gradient(135deg, #28a745, #20c997);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.warning-badge {
+  background: linear-gradient(135deg, #ffc107, #ff9800);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.checkmark {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.warning-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.success-badge h3,
+.warning-badge h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.score-display {
+  font-size: 1.2rem;
+  margin: 1rem 0;
+}
+
+.score-good {
+  color: #28a745;
+  font-size: 1.5rem;
+}
+
+.score-bad {
+  color: #dc3545;
+  font-size: 1.5rem;
+}
+
+.certificate-preview {
+  margin-top: 2rem;
+}
+
+.certificate-image {
+  max-width: 100%;
+  height: auto;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.certificate-details {
+  text-align: left;
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.certificate-details h4 {
+  color: #667eea;
+  margin-bottom: 0.5rem;
+}
+
+.certificate-attributes {
+  margin-top: 1rem;
+}
+
+.attribute {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.attribute:last-child {
+  border-bottom: none;
+}
+
+.attr-label {
+  font-weight: 600;
+  color: #666;
+}
+
+.attr-value {
+  color: #333;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+}
+
+.certificate-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-download {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-download:hover {
+  transform: translateY(-2px);
+}
+
+.requirement-text {
+  color: #666;
+  margin: 1rem 0;
+}
+
+.matches-info {
+  background: #fff3cd;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1.5rem;
+  text-align: left;
+}
+
+.matches-info h4 {
+  color: #856404;
+  margin-bottom: 0.5rem;
+}
+
+.matches-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.matches-info li {
+  padding: 0.5rem;
+  background: white;
+  margin: 0.5rem 0;
+  border-radius: 4px;
+  color: #856404;
+}
+
+.error-text {
+  color: #dc3545;
+  margin: 1rem 0;
+}
